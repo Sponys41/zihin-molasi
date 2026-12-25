@@ -1,0 +1,25 @@
+@font-face{font-family:Onest;src:url(onest-latin-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+2212,U+00D7}
+@font-face{font-family:Onest;src:url(onest-latin-ext-wght-normal.woff2) format('woff2');font-weight:100 900;font-display:swap;unicode-range:U+0100-02AF,U+1E00-1EFF}
+:root{--zemin:#dfe8ff;--kart:#fff;--murekkep:#14204a;--soluk:#4c5880;--ana:#2438c9;--sari:#ffcf33;--cizgi:#b4c2ee;font-size:18px}
+:root.buyuk{font-size:23px}*{box-sizing:border-box}
+body{margin:0;background:var(--zemin);color:var(--murekkep);font-family:Onest,system-ui,sans-serif;line-height:1.5}
+main{max-width:620px;margin:0 auto;padding:28px 18px 56px;min-height:100vh}
+h1{font-size:2.5rem;line-height:1.05;letter-spacing:-.035em;margin:.3em 0 .3em;font-weight:800;outline:0}h1.kucuk{font-size:1.15rem;letter-spacing:0;margin:.6em 0 0}h2{font-size:1.15rem;margin:1.8em 0 .4em}p{margin:.3em 0 .9em}
+button,.yukle{font:inherit;font-weight:650;min-height:52px;padding:10px 18px;border:2px solid var(--murekkep);border-radius:14px;background:var(--kart);color:var(--murekkep);cursor:pointer;touch-action:manipulation}
+button:focus-visible,input:focus-visible,.yukle:focus-visible{outline:4px solid var(--sari);outline-offset:2px;box-shadow:0 0 0 2px var(--murekkep)}
+button.ana{background:var(--ana);border-color:var(--ana);color:#fff}button.genis{width:100%;margin:.4em 0 1em}button.ana+button,button.cizgi+button{margin-left:10px}
+button.geri{min-height:44px;border:0;background:none;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+.oyunlar{list-style:none;margin:0;padding:0;display:grid;gap:10px}.oyunlar li{display:flex;background:var(--kart);border-radius:16px;overflow:hidden}
+.oyun{flex:1;text-align:left;border:0;border-radius:0;padding:14px 18px;display:grid;background:none}.oyun b{font-size:1.2rem;font-weight:750}.oyun span{font-weight:450;color:var(--soluk);font-size:.92rem}.oyun:hover{background:#f2f5ff}
+.yildiz{border:0;border-radius:0;background:none;font-size:1.6rem;width:64px;padding:0}.yildiz[aria-pressed=true]{background:var(--sari)}
+.ayar{display:flex;gap:12px;align-items:center;min-height:52px;cursor:pointer}.ayar input{width:26px;height:26px;accent-color:var(--ana);flex:none}.ayar b{display:block}.ayar span{color:var(--soluk)}.ayar b{color:var(--murekkep)}
+.alt{margin-top:24px}.kural{font-size:1.35rem;font-weight:600;line-height:1.35}
+.ust{display:flex;justify-content:space-between;align-items:center;gap:12px;font-weight:650}.sayac{font-variant-numeric:tabular-nums;background:var(--murekkep);color:#fff;border-radius:99px;padding:4px 14px}
+.soru{font-size:1.4rem;font-weight:700;text-align:center;margin:.8em 0 .6em}.kart,.raf{background:var(--kart);border-radius:22px;height:250px;display:grid;place-items:center;align-content:center;gap:10px}
+.kart svg{width:130px;fill:var(--ana)}.kart b{font-size:1.5rem}.raf{align-content:stretch;position:relative;padding:12px;background:linear-gradient(var(--kart) calc(50% - 1px),var(--cizgi) 0 calc(50% + 1px),var(--kart) 0)}.raf b{position:absolute;font-size:3.6rem;line-height:1;font-weight:800;left:0;right:0;text-align:center}.raf.ust{display:grid}.raf.ust b{top:30px}.raf.alt{margin:0}.raf.alt b{bottom:30px}
+.secenek{display:grid;gap:10px;grid-template-columns:1fr 1fr;margin-top:14px}.secenek button{min-height:72px;font-size:1.2rem}.secenek.n1,.secenek.n3{grid-template-columns:1fr}
+.izgara{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:380px;margin:auto}.izgara button{aspect-ratio:1;font-size:1.8rem;padding:0;border-color:var(--cizgi);opacity:1}.izgara button.yan{background:var(--sari);border-color:var(--murekkep)}
+.donut{min-height:2.2em;text-align:center;font-weight:700;font-size:1.2rem;margin-top:.8em}.donut.iyi{color:#0a6137}.donut.kotu{color:#a3152b}.sonuc{font-size:1.35rem}
+.cubuk{display:flex;align-items:flex-end;gap:6px;height:92px}.cubuk i{font-style:normal;font-weight:700;font-size:.85rem;background:var(--ana);color:#fff;width:34px;border-radius:7px 7px 0 0;text-align:center}
+#yedek{position:absolute;opacity:0;width:1px;height:1px}.yukle{display:inline-block;margin-left:10px}#yedek:focus-visible+*{outline:4px solid var(--sari)}
+@media(max-width:480px){h1{font-size:2.1rem}.yukle{margin:10px 0 0}}@media(prefers-reduced-motion:no-preference){button{transition:background .12s}}
