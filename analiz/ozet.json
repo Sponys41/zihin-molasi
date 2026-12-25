@@ -1,0 +1,37 @@
+{
+ "yorum": 49703,
+ "ilk": "2014-06-10",
+ "son": "2026-09-23",
+ "yildiz": {
+  "1": 4149,
+  "2": 1640,
+  "3": 2938,
+  "4": 8381,
+  "5": 32595
+ },
+ "dusuk": 8727,
+ "konu_dusuk": {
+  "Ücret ve abonelik": 3182,
+  "Ücretsiz oyun az, tekrar ediyor": 952,
+  "Çökme, donma, giriş": 698,
+  "Bildirim ve reklam": 480,
+  "İlerleme ve istatistik": 179,
+  "İnternet gerekiyor": 155,
+  "Talimat ve anlaşılırlık": 139,
+  "Küçük ekran, renk, okunurluk": 59,
+  "Oyunu kendim seçeyim": 53,
+  "Süre baskısı ve hız": 10
+ },
+ "konu_hepsi": {
+  "Ücret ve abonelik": 5877,
+  "Ücretsiz oyun az, tekrar ediyor": 1856,
+  "Oyunu kendim seçeyim": 357,
+  "Süre baskısı ve hız": 40,
+  "Talimat ve anlaşılırlık": 319,
+  "Çökme, donma, giriş": 944,
+  "İlerleme ve istatistik": 722,
+  "Küçük ekran, renk, okunurluk": 96,
+  "İnternet gerekiyor": 203,
+  "Bildirim ve reklam": 775
+ }
+}
